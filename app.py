@@ -78,7 +78,7 @@ BTN_SUCCESS = '#27ae60'
 BTN_UPDATE = '#34495e'     
 BTN_DANGER = '#c0392b'     
 BTN_SAVE = '#9b59b6'       
-API_KEY = "AIzaSyD3qFTdAnKGkjNkLICzNdZwH3D1EAOFjLs" 
+API_KEY = "" 
 client = None
 if API_KEY:
     try:
